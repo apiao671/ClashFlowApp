@@ -2,6 +2,23 @@
   "schema_version": 1,
   "releases": [
     {
+      "id": 495563925,
+      "tag_name": "v0.1.5-alpha.11",
+      "name": "ClashFlow 0.1.5-alpha.11",
+      "body": "# ClashFlow 0.1.5 Alpha 11（原生 Mac 预览版）\n\n构建号 186，适用于 Apple Silicon，需要 macOS 13 或更新版本。\n\n- 菜单栏左键打开完整面板，右键可开关代理、切换模式或测速收藏。主面板保持无滚动条，移除出口 IP、地区和刷新按钮，首页保留查询。修复菜单窗口销毁时可能出现的崩溃。\n- 在主窗口按 ⌘K 搜索配置、节点、设置和常用操作。手动换线后 15 秒内可撤销，也可锁定节点 15 分钟、1 小时或本次连接，暂停 ClashFlow 的智能切换。\n- 在“节点 → 质量历史 → 收藏对比”查看近 24 小时或 7 天的延迟、成功率、超时和波动。旧版未分类的失败不计为明确超时。\n- 在“连接”查看完整进程路径、规则和节点链。可按所选、匹配或全部范围关闭连接，确认后会复核目标并跳过新增连接。\n- 悬停每日流量图可查看上传、下载和合计，点击某天查看该配置当天的应用排行。诊断失败可直接前往相关设置或节点，处理后返回复检。\n\n可在 ClashFlow 主窗口进入“设置 → 更新”检查更新，或下载 DMG 手动安装。ZIP 用于应用内更新。本版使用本地签名，未经 Apple 公证，未提供 Intel 安装包。\n",
+      "draft": false,
+      "assets": [
+        {
+          "name": "ClashFlow-0.1.5-alpha.11-arm64.app.zip",
+          "sha256": "6dfc31e1f6be12c785fe6f0fcf2b0b6fbf3362b7f10405ec5dc7f4601a92e3a5"
+        },
+        {
+          "name": "ClashFlow-0.1.5-alpha.11-arm64.dmg",
+          "sha256": "af50c874c8b6a01c13a736b672b29ba405eaeb935e19aeba91bd259b1edbcfab"
+        }
+      ]
+    },
+    {
       "id": 495519292,
       "tag_name": "v0.1.5-alpha.10",
       "name": "ClashFlow 0.1.5-alpha.10",
