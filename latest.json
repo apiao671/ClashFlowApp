@@ -2,6 +2,35 @@
   "schema_version": 1,
   "releases": [
     {
+      "id": 500615619,
+      "tag_name": "v0.1.5-alpha.14",
+      "name": "ClashFlow 0.1.5-alpha.14",
+      "body": "# ClashFlow 0.1.5 Alpha 14（原生 Mac 预览版）\n\n构建号 190，支持 macOS 13 及以上。Apple Silicon 请下载 arm64，Intel 请下载 x86_64。\n\n- 菜单栏节点面板保持 300 点宽、每行 34 点。延迟与倍率在右侧上下排列，长名称可分两行显示。悬停可查看原名，搜索、收藏和切换继续使用完整名称。\n- 菜单栏的配置、策略组及统计页的每日用量日期支持搜索。重新选择当天也能打开应用排行。\n- 统一代理模式、选后锁定和倍率筛选的下拉框样式，调整“更多”“测速”“维护”等菜单按钮。选中锁定时长后显示锁图标和完整时长。\n- 配置卡片底部保留“更新订阅”或“重试更新”，右上角菜单移除重复入口。“从官方更新并覆盖…”更名为“官方覆盖更新…”。普通更新保留本地修改，覆盖更新仍需预检和确认。\n\nDMG 用于手动安装，ZIP 用于应用内更新。本版使用本地签名，未经 Apple 公证。Intel 包在 Apple Silicon Mac 上通过 Rosetta 验证，尚未在 Intel Mac 实机验收。\n",
+      "draft": false,
+      "assets": [
+        {
+          "name": "ClashFlow-0.1.5-alpha.14-arm64.app.zip",
+          "sha256": "6e1a60655bfc5dccda5219b53ac0aad701c6943c015572e3c2771f9a43771685",
+          "build": 190
+        },
+        {
+          "name": "ClashFlow-0.1.5-alpha.14-arm64.dmg",
+          "sha256": "74c98e3f0169ffe5d965e3aec400dca839de8089b945c96eb9ca23fcadbaf588",
+          "build": 190
+        },
+        {
+          "name": "ClashFlow-0.1.5-alpha.14-x86_64.app.zip",
+          "sha256": "339e5937fb1a05757bcc40f463bef25c4707dc04ff3b05a1f4a1888d68561a04",
+          "build": 190
+        },
+        {
+          "name": "ClashFlow-0.1.5-alpha.14-x86_64.dmg",
+          "sha256": "6fa891b9b88f2fc98c03c2dbec71a724d592bff91089a1d74f858a85c5128ffa",
+          "build": 190
+        }
+      ]
+    },
+    {
       "id": 500530531,
       "tag_name": "v0.1.5-alpha.13",
       "name": "ClashFlow 0.1.5-alpha.13",
