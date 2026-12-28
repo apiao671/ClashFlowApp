@@ -2,11 +2,11 @@
 
 本仓库分发 ClashFlow 原生 macOS 安装包，应用源码由 Gitee 仓库维护。
 
-原生 Mac 当前版本：**0.1.5-alpha.13**（预览版，构建号 189）。
+原生 Mac 当前版本：**0.1.5-alpha.14**（预览版，构建号 190）。
 
-[下载 Apple Silicon 安装包](https://github.com/apiao671/ClashFlowApp/releases/download/v0.1.5-alpha.13/ClashFlow-0.1.5-alpha.13-arm64.dmg) · [下载 Intel 安装包](https://github.com/apiao671/ClashFlowApp/releases/download/v0.1.5-alpha.13/ClashFlow-0.1.5-alpha.13-x86_64.dmg) · [查看发行说明](https://github.com/apiao671/ClashFlowApp/releases/tag/v0.1.5-alpha.13)
+[下载 Apple Silicon 安装包](https://github.com/apiao671/ClashFlowApp/releases/download/v0.1.5-alpha.14/ClashFlow-0.1.5-alpha.14-arm64.dmg) · [下载 Intel 安装包](https://github.com/apiao671/ClashFlowApp/releases/download/v0.1.5-alpha.14/ClashFlow-0.1.5-alpha.14-x86_64.dmg) · [查看发行说明](https://github.com/apiao671/ClashFlowApp/releases/tag/v0.1.5-alpha.14)
 
-本版支持按配置设置换线策略、批量管理倍率、手动更新订阅前预检和修复失效收藏。Intel 版本在 Apple Silicon Mac 上通过 Rosetta 验证，尚未在 Intel Mac 实机验收。
+本版优化菜单栏长节点名称显示、下拉选择和日期搜索，精简订阅卡片菜单。Intel 版本在 Apple Silicon Mac 上通过 Rosetta 验证，尚未在 Intel Mac 实机验收。
 
 需要 macOS 13 或更新版本，实际支持架构以发行附件为准。DMG 用于手动安装，ZIP 用于应用内更新；SHA-256 校验值保存在公开 `latest.json` 中，无需单独下载校验附件。
 
