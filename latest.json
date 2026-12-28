@@ -2,6 +2,35 @@
   "schema_version": 1,
   "releases": [
     {
+      "id": 500530531,
+      "tag_name": "v0.1.5-alpha.13",
+      "name": "ClashFlow 0.1.5-alpha.13",
+      "body": "# ClashFlow 0.1.5 Alpha 13（原生 Mac 预览版）\n\n构建号 189，支持 macOS 13 及以上。Apple Silicon 请下载 arm64，Intel 请下载 x86_64。\n\n- 菜单栏的节点选择器将收藏置顶，搜索和键盘选择不再重复列出同一节点。节点页按配置记住排序、筛选和展开的策略组。\n- 收藏节点智能切换支持按配置设置延迟优先、低倍率优先或倍率上限，默认跟随全局。展开换线条件预览可查看候选与排除原因，不额外测速。常规监测间隔仍为 15 分钟。\n- 在“管理倍率”批量设置节点倍率，默认保护已有标注，支持预览和撤销。统计新增倍率来源及计费明细，修改只影响后续采样。\n- 手动更新订阅前可查看节点变更、受影响的收藏和本地修改。确认后应用同一份内容。可选择替代节点，并在“上次更新变化”中修复失效收藏。\n- 换线后可查看仍经由原节点的连接，确认后关闭所选连接。配置卡片的多个编辑入口合并为“编辑配置”。\n- 应用更新显示构建号、失败阶段和重试入口，支持识别同版本的更高构建。\n- 修复 Intel 版在 Rosetta 下首次启动内核时可能误报无法读取版本的问题。\n\nDMG 用于手动安装，ZIP 用于应用内更新。两个架构均在 Apple Silicon Mac 上构建，Intel 包通过 Rosetta 验证，尚未在 Intel Mac 实机验收。本版使用本地签名，未经 Apple 公证。\n",
+      "draft": false,
+      "assets": [
+        {
+          "name": "ClashFlow-0.1.5-alpha.13-arm64.app.zip",
+          "sha256": "3aedf0b63e93bb3dc219e28dd04fb97d2f823e3f6e7d93505c3cfee3166af95a",
+          "build": 189
+        },
+        {
+          "name": "ClashFlow-0.1.5-alpha.13-arm64.dmg",
+          "sha256": "cc8f8d9b120e37e365c8f55f970ffb11c72f1052687d1d948fb376a65b2a33bc",
+          "build": 189
+        },
+        {
+          "name": "ClashFlow-0.1.5-alpha.13-x86_64.app.zip",
+          "sha256": "1b1f7733463b59d1e0dc680e1ed22d88a89b37e796abdd6506f2ef24b32f7424",
+          "build": 189
+        },
+        {
+          "name": "ClashFlow-0.1.5-alpha.13-x86_64.dmg",
+          "sha256": "2b39f1bcc3b86e30073517bc88a85754115f5e8dbed26d8fb127734dbf650e1e",
+          "build": 189
+        }
+      ]
+    },
+    {
       "id": 500289146,
       "tag_name": "v0.1.5-alpha.12",
       "name": "ClashFlow 0.1.5-alpha.12",
