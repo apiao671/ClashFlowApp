@@ -2,11 +2,11 @@
 
 本仓库分发 ClashFlow 原生 macOS 安装包，应用源码由 Gitee 仓库维护。
 
-原生 Mac 当前版本：**0.1.5-alpha.12**（预览版）。
+原生 Mac 当前版本：**0.1.5-alpha.13**（预览版，构建号 189）。
 
-[下载 macOS 安装包（arm64）](https://github.com/apiao671/ClashFlowApp/releases/download/v0.1.5-alpha.12/ClashFlow-0.1.5-alpha.12-arm64.dmg) · [查看发行说明](https://github.com/apiao671/ClashFlowApp/releases/tag/v0.1.5-alpha.12)
+[下载 Apple Silicon 安装包](https://github.com/apiao671/ClashFlowApp/releases/download/v0.1.5-alpha.13/ClashFlow-0.1.5-alpha.13-arm64.dmg) · [下载 Intel 安装包](https://github.com/apiao671/ClashFlowApp/releases/download/v0.1.5-alpha.13/ClashFlow-0.1.5-alpha.13-x86_64.dmg) · [查看发行说明](https://github.com/apiao671/ClashFlowApp/releases/tag/v0.1.5-alpha.13)
 
-Alpha 12 构建号 188 修复了自动安装时误报“旧应用未能退出”的问题。上次安装失败的用户请重新检查并下载更新。已装 Alpha 12 构建号 187 的用户请下载 DMG 手动覆盖。
+本版支持按配置设置换线策略、批量管理倍率、手动更新订阅前预检和修复失效收藏。Intel 版本在 Apple Silicon Mac 上通过 Rosetta 验证，尚未在 Intel Mac 实机验收。
 
 需要 macOS 13 或更新版本，实际支持架构以发行附件为准。DMG 用于手动安装，ZIP 用于应用内更新；SHA-256 校验值保存在公开 `latest.json` 中，无需单独下载校验附件。
 
